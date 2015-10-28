@@ -26,17 +26,30 @@ What the user is required to provide:
     * the user can use the method provided by the OpDataPlottable base class to make a beam window OpWfmPlot instance by using
 
          makeBeamWindow( self, wfm, time, slot, ch, default_color=(255,255,255,255), highlighted_color=(0,255,255,255), timepertick=None )
+    * of course, the user can also fill the designated container directly
 
 * cosmic waveforms:
-    * to be stored in the CosmicDiscVector object (in pylard/cosmicdisc.py) self.cosmics
-    * the above is a container around a class meant to store the waveform, CosmicDiscWindow
-    * use self.cosmicwfms.addWaveform( CosmicDiscWindow( wfm, slot, ch, time ) )
+    * like the beam waveforms, cosmic disc. waveforms are to be stored in an instance of the OpWfmPlot class
+    * the OpWfmPlotVector container object is provided by the base class and is called self.cosmicwindows
+    * the user can use the method provided by the OpDataPlottable base class to make a cosmic window OpWfmPlot instance by using
+
+         makeCosmicWindow( self, wfm, time, slot, ch, default_color=(255,255,255,255), highlighted_color=(0,255,255,255), timepertick=None )
+
+      or can fill self.cosmicwindows directly.
+
 
 The user can also provide optional data:
 
 * a graph to plot on the waveform plot:
-    * make a UserWaveformData( t, v, slot, ch, default_color=(255,255,255,255), highlighted_color=(whatever cyan is) )
-    * add it to the display as self.userGraphs( UserWaveformData( ... ) )
+    * use the method
+
+         self.makeUserWaveformPlot( self, wfm, time, slot, ch, default_color=(255,255,255,255), highlighted_color=(0,255,255,255), timepertick=None )
+
+      provided by the OpDataPlottable base class, or fill the container self.userwindows directly
+  
+
+
+Note that the waveform data for the beam windows, cosmic discriminator windows and any user waveform graph now is represented by the same of object. This means that the OpDetDisplay only needs to know how to handle one kind of waveform data object.
 
 ### Methods
 
