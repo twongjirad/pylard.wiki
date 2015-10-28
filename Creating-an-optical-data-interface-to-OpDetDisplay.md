@@ -57,4 +57,6 @@ The OpDetDisplay will call opdata.gotoEvent( event, run, subrun ) when it wants 
 
 Note that OpDetDisplay will call getNextEntryID() to load the first event.
 
+### Example
 
+[RawDigitsOpData](https://github.com/twongjirad/pylard/blob/develop/pylard/pylardata/rawdigitsopdata.py) (in pylard.pylardata) is an example of an implementation of this interface data product.
