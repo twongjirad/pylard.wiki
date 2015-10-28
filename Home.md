@@ -1,5 +1,9 @@
 Welcome to the pylard wiki!
 
-## installation errors seen:
+### Application Development Topics
+
+* [Interfacing your data product with the OpDetDisplay](https://github.com/twongjirad/pylard/wiki/Creating-an-optical-data-interface-to-OpDetDisplay)
+
+### installation errors seen:
 
 * [python dateutil==1.5 dependency error](https://github.com/twongjirad/pylard/wiki/python-dateutil==1.5-dependency-error)
