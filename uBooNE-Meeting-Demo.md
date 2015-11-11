@@ -53,3 +53,11 @@ Get ROOT
 
     sudo port install root5 +python27 +x11
 
+Get PyQt4 (and Qt4)
+
+    sudo port install py27-pyqt4
+
+To remove all of this:
+
+    sudo rm -rf /opt
+
