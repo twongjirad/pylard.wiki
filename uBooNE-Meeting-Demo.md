@@ -27,3 +27,6 @@ run pylard with larlite file
 
     pylard_larlite.py larlite_mcchargedpi_sample.root
 
+download data file. output from uboonecode/uboone/RawData/util/RawDigitsWriter_module.cc
+
+    rsync -av --progress 
