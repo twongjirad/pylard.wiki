@@ -43,3 +43,13 @@ if not a larlite user. use output of LArSoft module, uboonecode/uboone/RawData/u
 download data file. output from uboonecode/uboone/RawData/util/RawDigitsWriter_module.cc
 
     rsync -av --progress [username]@uboonegpvm03.fnal.gov:/uboone/data/users/tmw/pylard_demo_files/pmtrawdigits_run3566.root
+
+
+#### Install Tips Mac OSX
+
+Don't have most packages?  Get them with [MacPorts](https://guide.macports.org/#installing.macports)
+
+Get ROOT
+
+    sudo port install root5 +python27 +x11
+
