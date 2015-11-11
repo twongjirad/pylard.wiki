@@ -26,6 +26,10 @@ return to pylardemo folder. download MC file
 
     rsync -av --progress [username]@uboonegpvm03.fnal.gov:/uboone/data/users/tmw/pylard_demo_files/larlite_mcchargedpi_sample.root
 
+if not a larlite user
+
+    rsync -av --progress [username]@uboonegpvm03.fnal.gov:/uboone/data/users/tmw/pylard_demo_files/mc_piplus_rawdigits.root
+
 run pylard with larlite file
 
     pylard_larlite.py larlite_mcchargedpi_sample.root
