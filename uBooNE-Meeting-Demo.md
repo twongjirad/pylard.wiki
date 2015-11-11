@@ -1,3 +1,25 @@
 ### Installation
 
-* 
+Do you have ROOT, PyQt4?
+
+Install pip and virtualenv
+
+get the repo
+
+    git clone https://github.com/twongjirad/pylard.git
+
+make a new directory and virtual env
+
+    mkdir pylardemo
+    cd pylardemo
+    virtualenv --site-packages env
+    source env/bin/activate
+
+go back to pylard directory
+
+    python setup.py install
+
+download file
+
+    rsync -av --progress [username]@uboonegpvm03.fnal.gov:/uboone/data/users/tmw/pylard_demo_files/larlite_mcchargedpi_sample.root
+
