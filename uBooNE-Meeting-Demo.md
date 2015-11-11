@@ -12,7 +12,7 @@ make a new directory and virtual env
 
     mkdir pylardemo
     cd pylardemo
-    virtualenv --site-packages env
+    virtualenv --system-site-packages env
     source env/bin/activate
 
 go back to pylard directory
