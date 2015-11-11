@@ -26,7 +26,7 @@ go back to pylard directory
 
 return to pylardemo folder. download MC file
 
-    rsync -av --progress [username]@uboonegpvm03.fnal.gov:/uboone/data/users/tmw/pylard_demo_files/larlite_mcchargedpi_sample.root
+    rsync -av --progress [username]@uboonegpvm03.fnal.gov:/uboone/data/users/tmw/pylard_demo_files/larlite_mcchargedpi_sample.root .
 
 run pylard with larlite file
 
@@ -45,7 +45,7 @@ then run the viewer
 
 if not a larlite user. use output of LArSoft module, uboonecode/uboone/RawData/util/RawDigitsWriter_module.cc
 
-    rsync -av --progress [username]@uboonegpvm03.fnal.gov:/uboone/data/users/tmw/pylard_demo_files/mc_piplus_rawdigits.root
+    rsync -av --progress [username]@uboonegpvm03.fnal.gov:/uboone/data/users/tmw/pylard_demo_files/mc_piplus_rawdigits.root .
 
     cd pylardemo
     cp [pylard folder]/view_opdata.py .
@@ -55,7 +55,7 @@ if not a larlite user. use output of LArSoft module, uboonecode/uboone/RawData/u
 
 download data file. output from uboonecode/uboone/RawData/util/RawDigitsWriter_module.cc
 
-    rsync -av --progress [username]@uboonegpvm03.fnal.gov:/uboone/data/users/tmw/pylard_demo_files/pmtrawdigits_run3566.root
+    rsync -av --progress [username]@uboonegpvm03.fnal.gov:/uboone/data/users/tmw/pylard_demo_files/pmtrawdigits_run3566.root .
 
 
 #### Install Tips Mac OSX
@@ -70,7 +70,9 @@ Get PyQt4 (and Qt4)
 
     sudo port install py27-pyqt4
 
-To remove all of this:
+To remove Mac Ports Software:
 
-    sudo rm -rf /opt
+    rm -rf /opt
+
+(add sudo to front in order to get this command to actually work)
 
