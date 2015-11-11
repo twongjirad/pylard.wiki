@@ -19,7 +19,11 @@ go back to pylard directory
 
     python setup.py install
 
-download file
+return to pylardemo folder. download MC file
 
     rsync -av --progress [username]@uboonegpvm03.fnal.gov:/uboone/data/users/tmw/pylard_demo_files/larlite_mcchargedpi_sample.root
+
+run pylard with larlite file
+
+    pylard_larlite.py larlite_mcchargedpi_sample.root
 
