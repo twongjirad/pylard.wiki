@@ -30,13 +30,24 @@ return to pylardemo folder. download MC file
 
 run pylard with larlite file
 
-    pylard_larlite.py larlite_mcchargedpi_sample.root
+first start up your larlite environment
+
+    cd [larlite folder]
+    source config/setup.sh
+
+then run the viewer
+
+    cp [pylard folder]/view_larlite.py
+    python view_larlite.py larlite_mcchargedpi_sample.root
 
 #### RawDigitsWriter File
 
 if not a larlite user. use output of LArSoft module, uboonecode/uboone/RawData/util/RawDigitsWriter_module.cc
 
     rsync -av --progress [username]@uboonegpvm03.fnal.gov:/uboone/data/users/tmw/pylard_demo_files/mc_piplus_rawdigits.root
+
+    cp [pylard folder]/view_opdata.py
+    python view_opdata.py mc_piplus_rawdigits.root
 
 #### Data
 
