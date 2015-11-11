@@ -2,7 +2,7 @@ Welcome to the pylard wiki!
 
 ### Collaboration Meeting Demo
 
-* [uBooNE Meeting Demo]
+* [uBooNE Meeting Demo](https://github.com/twongjirad/pylard/wiki/uBooNE-Meeting-Demo)
 
 ### Application Development Topics
 
