@@ -22,17 +22,23 @@ go back to pylard directory
 
 ### Looking at MC/Data
 
+#### LArLite
+
 return to pylardemo folder. download MC file
 
     rsync -av --progress [username]@uboonegpvm03.fnal.gov:/uboone/data/users/tmw/pylard_demo_files/larlite_mcchargedpi_sample.root
 
-if not a larlite user
-
-    rsync -av --progress [username]@uboonegpvm03.fnal.gov:/uboone/data/users/tmw/pylard_demo_files/mc_piplus_rawdigits.root
-
 run pylard with larlite file
 
     pylard_larlite.py larlite_mcchargedpi_sample.root
+
+#### RawDigitsWriter File
+
+if not a larlite user. use output of LArSoft module, uboonecode/uboone/RawData/util/RawDigitsWriter_module.cc
+
+    rsync -av --progress [username]@uboonegpvm03.fnal.gov:/uboone/data/users/tmw/pylard_demo_files/mc_piplus_rawdigits.root
+
+#### Data
 
 download data file. output from uboonecode/uboone/RawData/util/RawDigitsWriter_module.cc
 
